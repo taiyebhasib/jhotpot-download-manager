@@ -60,7 +60,7 @@
 ---
 
 ### Support JDM (ঐচ্ছিক)
-**JDM (Jhotpot Download Manager)** সম্পূর্ণ ফ্রি ও ওপেন-সোর্স। সফটওয়্যারটি আপনার কাজে লাগলে এবং নতুন ফিচার ও আপডেট চালু রাখতে এক কাপ চা খাওয়াতে চাইলে নিচে ক্লিক করতে পারেন:
+**JDM (Jhotpot Download Manager)** সম্পূর্ণ ফ্রি। সফটওয়্যারটি আপনার কাজে লাগলে এবং নতুন ফিচার ও আপডেট চালু রাখতে এক কাপ চা খাওয়াতে চাইলে নিচে ক্লিক করতে পারেন:
 
 <details>
   <summary><strong>Support JDM via bKash (Bangladesh)</strong></summary>
