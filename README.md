@@ -57,6 +57,19 @@
 ৫. JDM-এর Settings থেকে "Install Browser Extension Host" বাটনে ক্লিক করা নিশ্চিত করুন।
 ৬. Firefox ব্রাউজার রিস্টার্ট করুন।
 
+---
+
+### Support JDM (ঐচ্ছিক)
+**JDM (Jhotpot Download Manager)** সম্পূর্ণ ফ্রি ও ওপেন-সোর্স। সফটওয়্যারটি আপনার কাজে লাগলে এবং নতুন ফিচার ও আপডেট চালু রাখতে এক কাপ চা খাওয়াতে চাইলে নিচে ক্লিক করতে পারেন:
+
+<details>
+  <summary><strong>Support JDM via bKash (Bangladesh)</strong></summary>
+  <br>
+  <img src="https://img.shields.io/badge/bKash-Send%20Money-E2136E?style=for-the-badge" alt="bKash"/>
+  <p><strong>bKash (Personal):</strong> <code>01521525899</code></p>
+  <p><em>রেফারেন্সে চাইলে "JDM" লিখতে পারেন। আপনার সাপোর্টের জন্য ধন্যবাদ।</em></p>
+</details>
+
 
 সহায়তা ও যোগাযোগ: MD. Taiyeb Ul Hasib
 ঝটপট ডাউনলোড ম্যানেজার ব্যবহারের জন্য ধন্যবাদ!
